@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed --name "AutoClicker_Pro" --icon=favicon.ico --add-data "README.md;." --exclude-module tkinter --exclude-module matplotlib --exclude-module numpy --exclude-module scipy autoclicker.py

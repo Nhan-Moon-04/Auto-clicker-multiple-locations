@@ -1,6 +1,28 @@
 # 🎯 AutoClicker Pro - Dự án học tập
 
-## 📱 Các phiên bản có sẵn
+## � Hệ thống License
+
+**AutoClicker Pro** sử dụng mô hình **FREEMIUM** giống Laragon:
+
+### 🆓 **Phiên bản MIỄN PHÍ**
+
+- ✅ **Đầy đủ tính năng** - Không giới hạn chức năng
+- ✅ Sử dụng vĩnh viễn hoàn toàn FREE
+- 📢 Popup quảng cáo xuất hiện **mỗi 5 phút** (có thể bỏ qua)
+
+### 💎 **Phiên bản PRO (License)**
+
+- 🚫 **Tắt popup quảng cáo vĩnh viễn**
+- ⚡ Hỗ trợ ưu tiên 24/7
+- 💝 Ủng hộ developer phát triển tiếp
+
+### 📞 **Mua License**
+
+- **WhatsApp: 0989057191**
+- **Giá**: Chỉ từ 50.000đ
+- **Thanh toán**: Chuyển khoản, ví điện tử
+
+## �📱 Các phiên bản có sẵn
 
 ### 1. **autoclicker_fixed.py** - ⭐ KHUYẾN NGHỊ
 
